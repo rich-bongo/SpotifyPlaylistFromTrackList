@@ -1,0 +1,10 @@
+{
+    "ACCESS_TOKEN": "will be populated by the python application",
+    "REFRESH_TOKEN": "will be populated by the python application",
+    "AUTH_CODE": "From step 4 in readme",
+    "CALLBACK": "callback here - copy from app creation",
+    "CLIENT_ID": "spotify client id - copy from app creation",
+    "CLIENT_SECRET": "spotify client secret - copy from app creation",
+    "SCOPE": "user-library-read playlist-modify-private playlist-modify-public user-read-private user-read-email",
+    "UID": "your spotify user name"
+}

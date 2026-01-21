@@ -1,0 +1,7 @@
+.idea/
+__pycache__/
+config/config_data.json
+venv/
+Data/itunes.pdf
+Data/Itune_Library.xml
+Data/itunes.csv
